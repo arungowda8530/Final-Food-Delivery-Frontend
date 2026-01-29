@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="FoodieExpress - Order delicious food from top restaurants. Fast delivery, great prices, amazing taste!">
+    <title>FoodieExpress - Delicious Food Delivered Fast</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍔</span>
+                FoodieExpress
+            </a>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="restaurants.html" class="nav-link">Restaurants</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                </ul>
+                <div class="cart-icon" id="cartIcon">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-restaurant-food-preparation-1744-large.mp4"
+                type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🚀 Free delivery on first order!</span>
+                <h1 class="hero-title">
+                    Delicious Food, <br><span>Delivered Fast</span>
+                </h1>
+                <p class="hero-description">
+                    Craving something delicious? Order from your favorite restaurants and get fresh,
+                    hot meals delivered to your doorstep in minutes. Experience the joy of hassle-free dining!
+                </p>
+                <div class="hero-buttons">
+                    <a href="restaurants.html" class="btn btn-primary btn-lg">
+                        <span>🍕</span> Order Now
+                    </a>
+                    <a href="#how-it-works" class="btn btn-secondary btn-lg">
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">500+</div>
+                        <div class="hero-stat-label">Restaurants</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">50K+</div>
+                        <div class="hero-stat-label">Happy Customers</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">30 min</div>
+                        <div class="hero-stat-label">Avg Delivery</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works section" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It <span class="text-gradient">Works</span></h2>
+            <p class="section-subtitle">Order your favorite food in just 3 simple steps</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon">
+                        📍
+                        <span class="step-number">1</span>
+                    </div>
+                    <h3 class="step-title">Choose Location</h3>
+                    <p class="step-description">Enter your delivery address or let us detect your location automatically
+                    </p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">
+                        🍴
+                        <span class="step-number">2</span>
+                    </div>
+                    <h3 class="step-title">Select Restaurant</h3>
+                    <p class="step-description">Browse through hundreds of restaurants and choose your favorites</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">
+                        🛵
+                        <span class="step-number">3</span>
+                    </div>
+                    <h3 class="step-title">Get Delivered</h3>
+                    <p class="step-description">Sit back and relax while we deliver fresh food to your doorstep</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories section" id="categories">
+        <div class="container">
+            <h2 class="section-title">Explore <span class="text-gradient">Categories</span></h2>
+            <p class="section-subtitle">Find exactly what you're craving from our wide selection</p>
+            <div class="categories-grid">
+                <a href="restaurants.html?cuisine=pizza" class="category-card">
+                    <div class="category-emoji">🍕</div>
+                    <h3 class="category-name">Pizza</h3>
+                    <p class="category-count">45+ Places</p>
+                </a>
+                <a href="restaurants.html?cuisine=burger" class="category-card">
+                    <div class="category-emoji">🍔</div>
+                    <h3 class="category-name">Burgers</h3>
+                    <p class="category-count">35+ Places</p>
+                </a>
+                <a href="restaurants.html?cuisine=indian" class="category-card">
+                    <div class="category-emoji">🍛</div>
+                    <h3 class="category-name">Indian</h3>
+                    <p class="category-count">60+ Places</p>
+                </a>
+                <a href="restaurants.html?cuisine=chinese" class="category-card">
+                    <div class="category-emoji">🥡</div>
+                    <h3 class="category-name">Chinese</h3>
+                    <p class="category-count">40+ Places</p>
+                </a>
+                <a href="restaurants.html?cuisine=desserts" class="category-card">
+                    <div class="category-emoji">🍰</div>
+                    <h3 class="category-name">Desserts</h3>
+                    <p class="category-count">30+ Places</p>
+                </a>
+                <a href="restaurants.html?cuisine=biryani" class="category-card">
+                    <div class="category-emoji">🍚</div>
+                    <h3 class="category-name">Biryani</h3>
+                    <p class="category-count">25+ Places</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Restaurants Section -->
+    <section class="featured-restaurants section" id="about">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="text-gradient">Restaurants</span></h2>
+            <p class="section-subtitle">Handpicked top-rated restaurants just for you</p>
+            <div class="restaurants-grid" id="featuredRestaurants">
+                <!-- Restaurants will be loaded dynamically -->
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="restaurants.html" class="btn btn-primary btn-lg">View All Restaurants</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container">
+            <h2 class="section-title">What Our <span class="text-gradient">Customers</span> Say</h2>
+            <p class="section-subtitle">Don't just take our word for it</p>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        FoodieExpress has completely changed how I order food. The delivery is always on time
+                        and the food arrives hot and fresh. Absolutely love it!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">R</div>
+                        <div class="testimonial-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        Amazing variety of restaurants! I discovered so many new places through this app.
+                        The deals are fantastic and customer service is top-notch.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">P</div>
+                        <div class="testimonial-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Food Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        The UI is so intuitive and easy to use. Ordering takes just a few taps.
+                        Best food delivery experience I've had so far!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">A</div>
+                        <div class="testimonial-info">
+                            <h4>Amit Patel</h4>
+                            <p>Tech Professional</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        Late night cravings? No problem! FoodieExpress delivers even at midnight.
+                        The tracking feature is super helpful.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">S</div>
+                        <div class="testimonial-info">
+                            <h4>Sneha Reddy</h4>
+                            <p>Night Owl</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Download Section -->
+    <section class="app-download section">
+        <div class="container">
+            <div class="app-content">
+                <div class="app-text">
+                    <h2>Get the App for <span class="text-gradient">Faster Ordering</span></h2>
+                    <p>Download our mobile app and get exclusive offers, real-time order tracking,
+                        and a seamless ordering experience at your fingertips.</p>
+                    <div class="app-features">
+                        <div class="app-feature">
+                            <div class="app-feature-icon">✓</div>
+                            <span>Exclusive app-only discounts</span>
+                        </div>
+                        <div class="app-feature">
+                            <div class="app-feature-icon">✓</div>
+                            <span>Real-time GPS tracking</span>
+                        </div>
+                        <div class="app-feature">
+                            <div class="app-feature-icon">✓</div>
+                            <span>Save favorite orders</span>
+                        </div>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <span class="app-btn-icon">🍎</span>
+                            <div class="app-btn-text">
+                                <span>Download on the</span>
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="app-btn">
+                            <span class="app-btn-icon">▶️</span>
+                            <div class="app-btn-text">
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="app-image">
+                    <div
+                        style="width: 300px; height: 500px; background: var(--gradient-primary); border-radius: 40px; display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem; box-shadow: var(--shadow-xl);">
+                        📱
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🍔</span>
+                        FoodieExpress
+                    </a>
+                    <p class="footer-description">
+                        Bringing delicious food from your favorite restaurants right to your doorstep.
+                        Fast, reliable, and always fresh.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📺</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="restaurants.html" class="footer-link">Restaurants</a></li>
+                        <li><a href="#" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="restaurants.html?cuisine=pizza" class="footer-link">Pizza</a></li>
+                        <li><a href="restaurants.html?cuisine=burger" class="footer-link">Burgers</a></li>
+                        <li><a href="restaurants.html?cuisine=indian" class="footer-link">Indian</a></li>
+                        <li><a href="restaurants.html?cuisine=chinese" class="footer-link">Chinese</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><a href="#" class="footer-link">FAQs</a></li>
+                        <li><a href="#" class="footer-link">Partner with Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 FoodieExpress. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 class="cart-title">🛒 Your Cart</h3>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically loaded -->
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-summary">
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">₹0</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Delivery Fee</span>
+                    <span id="deliveryFee">₹40</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Taxes</span>
+                    <span id="cartTax">₹0</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>Total</span>
+                    <span id="cartTotal">₹0</span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
